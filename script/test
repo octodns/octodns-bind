@@ -8,4 +8,4 @@ source "${SCRIPT_PATH}/common.sh"
 export BIND_KEY_NAME=
 export BIND_KEY_SECRET=
 
-pytest --disable-network "$@"
+pytest --disable-socket "$@"

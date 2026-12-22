@@ -22,7 +22,7 @@ export BIND_KEY_NAME=
 export BIND_KEY_SECRET=
 
 pytest \
-  --disable-network \
+  --disable-socket \
   --cov-reset \
   --cov=$SOURCE_DIR \
   --cov-fail-under=100 \
